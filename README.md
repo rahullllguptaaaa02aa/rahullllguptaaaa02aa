@@ -1,4 +1,3 @@
- Hi there 👋
  # 💫 About Me:
 💻 I’m currently working on Full Stack Development and improving my DSA skills<br>🤝 I’m looking for internships and tech opportunities<br>🌱 I’m currently learning DSA, Full Stack Development, and AI/ML fundamentals<br>🚀 Hackathon Participant & 1st Place Winner at Technovate 2026<br>💬 Ask me about Java, Python, beginner web development, and GitHub<br>🎯 Aspiring Software Developer passionate about learning and building real-world projects<br>⚡ Fun fact: I enjoy solving problems under pressure and leading teams during hackathons<br>
 
